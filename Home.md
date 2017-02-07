@@ -11,11 +11,14 @@ Simple steps to configuring your QtCreator IDE:
     1. On **Build Settings**:
         1. Remove all possible build configurations
         1. Remove all Build and Clean Steps for prevent problems
+        ![Build Settings](https://raw.githubusercontent.com/wiki/dhabyx/plasma-simpleMonitor/images/build-settings.png)
     1. On Run Settings
         1. Add *Custom Executable* configuration to **Run Configuration**.
+        ![Custom Executable](https://raw.githubusercontent.com/wiki/dhabyx/plasma-simpleMonitor/images/custom-exec.png)
         1. Configure these settings:
             1. Executable: *plasmoidviewer*
             1. Command line arguments: *-f planar -a plasmoid/*
             1. Working directory: *%{sourceDir}*
         1. Remove **plasma-simpleMonitor** from **Run Configurtion**
+        ![Run Settings](https://raw.githubusercontent.com/wiki/dhabyx/plasma-simpleMonitor/images/run-settings.png)
 1. Enjoy!
